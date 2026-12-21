@@ -14,7 +14,7 @@ catalog:
   vite-plus: 1.4.0
   "@playwright/test": 1.64.1
   blume: 2.3.0
-  wrangler: 4.175.0
+  wrangler: 4.176.0
   "@cloudflare/workers-types": 5.20261216.1
 overrides:
   vite@*: "catalog:"
