@@ -45,7 +45,7 @@ jobs:
 
       - uses: voidzero-dev/setup-vp@18364cd6654b7cbd8e66ce9e864c858e19681f28 # v1.23.1
         with:
-          node-version: "24.24.0"
+          node-version: "26.15.1"
           cache: true
 
       # `all` で全画像を撮り直す。既定（changed）は比較に落ちた画像だけを上書きするため、
